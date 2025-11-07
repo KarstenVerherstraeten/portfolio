@@ -167,7 +167,7 @@ const FallingText = ({
     return (
         <div
             ref={containerRef}
-            className="relative z-[1] w-full h-full cursor-pointer text-center pt-8"
+            className="relative z-[1] w-full min-h-screen cursor-pointer text-center pt-8"
         >
             <div
                 ref={textRef}

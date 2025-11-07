@@ -100,7 +100,7 @@ const CurvedLoop = ({
 
     return (
         <div
-            className="min-h-screen flex items-center justify-center w-full"
+            className="bg-white flex items-center justify-center w-full"
             style={{ visibility: ready ? 'visible' : 'hidden', cursor: cursorStyle }}
             onPointerDown={onPointerDown}
             onPointerMove={onPointerMove}
@@ -118,7 +118,7 @@ const CurvedLoop = ({
                     <path ref={pathRef} id={pathId} d={pathD} fill="none" stroke="transparent" />
                 </defs>
                 {ready && (
-                    <text xmlSpace="preserve" className={`fill-white ${className ?? ''}`}>
+                    <text xmlSpace="preserve" className={`fill-black ${className ?? ''}`}>
                         <textPath ref={textPathRef} href={`#${pathId}`} startOffset={offset + 'px'} xmlSpace="preserve">
                             {totalText}
                         </textPath>

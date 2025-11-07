@@ -24,6 +24,7 @@
     },
     "dependencies": {
         "gsap": "^3.13.0",
+        "lucide-react": "^0.553.0",
         "matter-js": "^0.20.0"
     }
 }
